@@ -1,6 +1,10 @@
 <HTML>
 <HEAD><TITLE>ATIVIDADE DE VERSIONAMENTO</TITLE></HEAD>
 <BODY>
+<<<<<<< HEAD
    <H1> VERSIONAMENTO E GIT </H1>
+=======
+ <H1> GIT </H1>
+>>>>>>> 2e75a2d (alteração H1 para GIT na branch feature1)
 </BODY>
 </HTML>
