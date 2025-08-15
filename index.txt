@@ -1,1 +1,6 @@
-Alteração feita diretamente no GitHub
+<HTML>
+<HEAD><TITLE>ATIVIDADE DE VERSIONAMENTO</TITLE></HEAD>
+<BODY>
+   <H1> VERSIONAMENTO E GIT </H1>
+</BODY>
+</HTML>
